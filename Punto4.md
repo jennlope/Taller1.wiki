@@ -1,5 +1,6 @@
 ### Patrón Facade
 ![image](https://github.com/user-attachments/assets/ff630ecc-575f-4adf-babb-a4bb481aa7f8)
+
 Esto está utilizando el patrón Facade, puesto que en las vistas se esta “escondiendo” de cierta forma el acceso a la base de datos (MongoDB) detrás de invocar funciones simples y reutilizables en cualquier parte del código.
 
 Esto otorga unas ciertas ventajas: 
