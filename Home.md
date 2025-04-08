@@ -1,4 +1,4 @@
 Welcome to the Taller1 wiki!
 
 ## Puntos del taller
-[Inversión de dependencias]()
+[Punto 3: Inversión de dependencias ](Punto3)
