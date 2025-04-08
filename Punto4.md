@@ -6,3 +6,5 @@ Esto otorga unas ciertas ventajas:
 
 - Otros módulos pueden utilizar el **get_col_clientes()** sin repetir código.
 - Si cambio de base de datos, no hay problemas, solo debo cambiar la forma en la que obtengo el cliente directamente en las funciones (interfaces) y seguiría funcionando. Por ende mi vista no depende directamente de **MongoClient**
+
+La decisión por la cual se escogió este patrón de diseño es porque con este concedemos una interfaz simple, fácil de usar y entendible a un subsistema o atributo de la aplicación que por si solo ya es bastante más complejo. Brindándonos versatilidad a la hora de utilizar las colecciones de la base de datos, en este caso, lo que reduce en gran medida su complejidad. 
