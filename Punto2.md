@@ -1,4 +1,4 @@
-## Principal aspeto a mejorar
+## Principal aspecto a mejorar
 Como hemos aprendido por medio de este curso, la estructura y organización de una aplicación web debe orientarse a la separación de responsabilidades, seguridad, mantenibilidad y reutilización del código. Uno de los principales aspectos a mejorar es cambiar de vistas basadas en funciones (FBV) a vistas basadas en clases (CBV), lo cual facilita la extensión, la reutilización y la organización lógica de las vistas.
 
 ## Usabilidad
@@ -32,7 +32,7 @@ Usar sesiones (request.session) para manejar usuarios.
 Añadir {% csrf_token %} en todos los formularios.
 
 
-## Conclusion
+## Conclusión
 Como aprendimos en clase, lo ideal es que las vistas estén organizadas con clases, que la lógica de acceso a datos esten separadas, y que se usen buenas prácticas de seguridad.
 
-Nuestro proyecto tiene una buena base, pero usando CBVs, inversión de dependencias y técnicas actuales, lo podriamos volver mucho más profesional, escalable y seguro.
+Nuestro proyecto pasado de P1 tiene una buena base, pero usando CBVs, inversión de dependencias y técnicas actuales, lo podriamos volver mucho más profesional, escalable y seguro.
