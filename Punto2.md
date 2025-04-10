@@ -40,6 +40,18 @@ Usar sesiones (request.session) para manejar usuarios.
 
 Añadir {% csrf_token %} en todos los formularios.
 
+## Aspectos para aplicar inversión
+### Actualmente
+Las imágenes se guardan directo en una carpeta local.
+
+### Mejorar aplicando inversión
+Tener una interfaz de almacenamiento de archivos(imagenes de los productos), y luego implementaciones para:
+
+-Guardar localmente
+
+-Guardado en AWS
+
+-Guardado en Google Cloud
 
 ## Conclusión
 Como aprendimos en clase, lo ideal es que las vistas estén organizadas con clases, que la lógica de acceso a datos esten separadas, y que se usen buenas prácticas de seguridad.
