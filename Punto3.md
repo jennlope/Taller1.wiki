@@ -13,7 +13,7 @@ Igualmente se modificó un poco la verificación de que un usuario exista, pues 
 
 ![image](https://github.com/user-attachments/assets/afa3bb14-183d-4f24-a693-dc54e08b526f)
 
-Lo mismo se hace en la vista SignUp, donde tras verificar que no haya ningún error en los datos, o en su defecto vacíos, obtenemos la colección de los datos del usuario y buscamos una con esas características, esto se hace para comprobar que el usuario no este registrado. En caso de que encuentre un usuario ya existente marca todos los campos del usuario como ya existentes. En caso de que no exista un usuario con esas credenciales lo registra y posteriormente lo inserta en la base de datos utilizando nuevamente la instancia del método que obtiene las colecciones de los usuarios (interfaz).
+Lo mismo se hace en la vista SignUp, donde tras verificar que no haya ningún error en los datos, o en su defecto vacíos, obtenemos la colección de los datos del usuario y buscamos un usuario con esas características, esto se hace para comprobar que el usuario no este registrado. En caso de que encuentre un usuario ya existente marca todos los campos del usuario como ya existentes. En caso de que no exista un usuario con esas credenciales lo registra y posteriormente lo inserta en la base de datos utilizando nuevamente la invocación de la función (interfaz) que obtiene la colección de datos de los usuarios.
 
 ![image](https://github.com/user-attachments/assets/0a8a9c8f-091c-4e72-99e7-1b2c32a287cf)
 ![image](https://github.com/user-attachments/assets/c675f01c-ceb4-4ff9-842a-9f6558a2f5cb)
@@ -22,4 +22,4 @@ Lo mismo se hace en la vista SignUp, donde tras verificar que no haya ningún er
 ![image](https://github.com/user-attachments/assets/12fff10e-fec9-4793-baf8-1484b772d0f2)
 ![image](https://github.com/user-attachments/assets/fbd895a5-d93f-443d-ac9c-61f7687947a6)
 
-Igualmente pasa en demás vistas del controlador, pues lo que se hace es que se invoca el llamado a la función (interfaz) que obtiene las colecciones de la base de datos. La de obtener los productos, la de los carros, nuevamente la de los clientes. Básicamente, la ventaja que nos ofrecen las distintas interfaces es que en cualquier parte del código podemos obtener una colección especifica sin la necesidad de modificar en ninguna parte la vista y acceder a la colección especifica que se necesite en el momento.
+Igualmente pasa en demás funciones del controlador, pues lo que se hace es que se invoca el llamado a la función (interfaz) que obtiene las colecciones de la base de datos. La de obtener los productos, la de los carros, nuevamente la de los clientes. Básicamente, la ventaja que nos ofrecen las distintas interfaces es que en cualquier parte del código podemos obtener una colección especifica sin la necesidad de modificar en ninguna parte la vista y acceder a la colección especifica que se necesite en el momento.
