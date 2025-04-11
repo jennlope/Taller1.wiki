@@ -41,10 +41,7 @@ Usar sesiones (request.session) para manejar usuarios.
 Añadir {% csrf_token %} en todos los formularios.
 
 ## Aspectos para aplicar inversión
-### Actualmente
-Las imágenes se guardan directo en una carpeta local.
-
-### Mejorar aplicando inversión
+### Almacenamiento aplicando inversión
 Tener una interfaz de almacenamiento de archivos(imagenes de los productos), y luego implementaciones para:
 
 -Guardar localmente
