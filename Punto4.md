@@ -15,7 +15,7 @@ La decisión por la cual se escogió este patrón de diseño es porque con este 
 
 El patrón observer que es de tipo comportamental, nos sirve mucho para notificar cuando necesitamos que un objeto le indique a otro que algo ha cambiado, que su estado es diferente. 
 
-Lo que se hace es que se implementa una clase base, que indica a las otras clases hijas observadoras que deben contener el método de “on_user_created” pues se quiere manejar el envió de la confirmación de que el usuario está registrado y de un correo de bienvenida. Luego, tenemos las clases que se encargan de elaborar el mensaje con la información del usuario y, una clase publicador, que se encarga de finalmente de publicar (notificar el mensaje).
+Lo que se hace es que se implementa una clase base, que indica a las otras clases hijas observadoras que deben contener el método de “on_user_created” pues se quiere manejar el envió de la confirmación de que el usuario está registrado y de un correo de bienvenida. Luego, tenemos las clases que se encargan de elaborar el mensaje con la información del usuario y, una clase publicador, que se encarga finalmente de publicar (notificar el mensaje).
 
 ![image](https://github.com/user-attachments/assets/c3f55bfa-a332-4fe3-b6a4-944c24afce94)
 
