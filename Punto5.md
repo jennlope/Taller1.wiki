@@ -3,8 +3,9 @@
 Actividad 5 (Aplicación de patrón de Diseño Django): Escoja alguno de los patrones de diseño de Django vistos en clase (puede ser más de uno) y aplíquelo en alguna de las funcionalidades de su proyecto original. Indique claramente el proceso de decisión detrás de la elección del patrón y cómo mejora la implementación usando el patrón elegido. Documente bien los cambios en el repositorio. Deben implementar por lo menos dos patrones, para dos partes 
 diferentes de la arquitectura (ejemplo: Vistas CRUD para controladores y Normalización para Modelos). 
 
-## Patron Template Method
-### El proceso de desicion detras de este metodo fue bastante complejo puesto que olvidé que debia trabajar sobre el proyecto original y no en uno de los modificados anteriormente, cosa que no ocurre con el siguiente, por lo que en el momento de aplicar este patron estoy trabajando sobre la rama original, por ende, teniendo en cuenta que debia hacer cambios sin modificar commits anteriores, opte por el Template Method puesto que este me daria una "Plantilla" sobre el flujo de ejecucion base del registro de los usuarios, es decir, que se ejecute de la misma forma siempre ignorando pasos mas especificos.
+Patron Singleton 1/2
+Elegi el patron singleton porque era uno de los mas sencillos de aplicar y mas utiles, puesto que aplicando unas cuantas lineas de codigo podria centralizar mas la conexion con la bd y asi no crear muchas instancias de la bd Mongo, funcionando segun el patron singleton que seria una unica conexion, algo que note (No puedo asegurarlo, es lo que senti), es que la velocidad aumento de forma muy notable una vez implementado el patron singleton, los tiempo de carga se redujeron.
 
-### Como mejora?
-### Antes de la implementacion del patron, cada vez se registra un usuario, se define el flujo de trabajo completo (crear usuario, notificar observadores, etc.) en varias partes del codigo (Aunque el general el codigo esta pesimamente optimizado y se podria limpiar). Esto podria llevar a la repeticion y posibles errores en otros lugares mas adelante (Pensando en escalabilidad).
+## Cambios
+Los cambios realizados fueron que cree la clase MongoConnectionSingleton en el archivo singleton.py para encapsular la conexion unica a MongoDB, cree el archivo db.py para meter las funciones que antes eran "Colections" (Clientes, Productos, Compras, BuyerCar) utilizando la instancia unica, y por ultimo, en las views se implementa lo anterior (Mas o menos lineas 8 - 20).
+
